@@ -1,0 +1,1 @@
+Develop a functional Flask-based web application with separate interfaces for customers, tailors, and administrators. Implement user registration and login, role-based dashboards, customer measurement management, appointment booking, and order tracking. The application uses Flask routes, HTML templates, and backend logic to support the main project workflows.
