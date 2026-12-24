@@ -1,0 +1,24 @@
+NOTE: Generated offline using NotificationService.build_booking_message_parts() with placeholder data.
+No real AWS SNS message or email was sent.
+
+Subject: TailorBooking Confirmation - Order TB-2026-DEMO01
+------------------------------------------------------------
+Hello Sample Customer,
+
+Thank you for booking with TailorBooking. Your tailoring appointment has been registered successfully. You can track stitching progress anytime inside your customer dashboard.
+
+Order ID:         TB-2026-DEMO01
+Service Type:     Bespoke Two-Piece Suit
+Category:         Stitching
+Appointment Date: 2026-12-28 (11:00 AM - 01:00 PM)
+Pickup Date:      2026-12-29
+Delivery Date:    2027-01-06
+Fabric:           Italian Merino Wool (Customer's own fabric)
+Pickup Address:   Sample Address, Tirupati (Placeholder)
+Estimated Price:  INR 4,500.00
+Status:           Pending
+Progress:         10%
+Updated At:       2026-12-24T04:47:20+00:00
+
+Warm regards,
+The TailorBooking Atelier Team
