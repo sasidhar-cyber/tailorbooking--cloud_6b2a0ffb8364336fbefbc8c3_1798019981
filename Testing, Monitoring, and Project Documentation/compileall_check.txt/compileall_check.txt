@@ -1,0 +1,2 @@
+Command: .venv/bin/python -m compileall -q app.py config.py models routes services tests
+Result:  compileall: OK (0 errors)
